@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lomas-ddh-v37';
+const CACHE_NAME = 'lomas-ddh-v38';
 const ASSETS = [
     './',
     './index.html',
