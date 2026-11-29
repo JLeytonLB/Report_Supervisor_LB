@@ -523,8 +523,17 @@ function cerrarSesion() {
     ];
 
     let mapaSondas = {
-    "EDM-5650": {"modelo": "EDM-2000", "metodo": "DDH"},
-    "SCHRAMM-106": {"modelo": "SCHRAMM T685W", "metodo": "RC"}
+    'EDM-5650': {'modelo': 'EDM-2000', 'metodo': 'DDH'},
+    #'EDM-5649': {'modelo': 'EDM-2000', 'metodo': 'DDH'},
+    'EDM95K-108': {'modelo': 'EDM-95', 'metodo': 'RC'},
+    'EDM95K-109': {'modelo': 'EDM-95', 'metodo': 'RC'},
+    'SCHRAMM-107': {'modelo': 'SCHRAMM T685W', 'metodo': 'RC'},
+    #'SCHRAMM-106': {'modelo': 'SCHRAMM T685W', 'metodo': 'RC'},
+    #'EDM-MP-104': {'modelo': 'EDM-2000-MP', 'metodo': 'RC'},
+    #'LF-90': {'modelo': 'UDR', 'metodo': 'DDH'},
+    'LF-230-58': {'modelo': 'Boart LongYear', 'metodo': 'DDH'},
+    #'LF-90-56': {'modelo': 'Boart LongYear', 'metodo': 'DDH'},
+    #'LF-90-56': {'modelo': 'UDR', 'metodo': 'DDH'},
 };
 
     const datosPozos = {
@@ -1406,92 +1415,52 @@ function ejecutarGuardadoSilencioso() {
     }
 }
                                              
-function guardarBorradoresSilencioso() {
-  const sondaSelect = document.getElementById('sonda');
-  const sondaVal = sondaSelect ? sondaSelect.value.trim() : '';
-  
-  if (!sondaVal || sondaVal.includes('Seleccionar')) return; // No guardar si no hay sonda seleccionada
+function guardarBorradorSilencioso() {
+    const borrador = {
+        empresa: document.getElementById('empresa')?.value || '',
+        proyecto: document.getElementById('proyecto')?.value || '',
+        fecha: document.getElementById('fecha')?.value || '',
+        turno: document.getElementById('turno')?.value || '',
+        sonda: document.getElementById('sonda')?.value || '',
+        modeloEquipo: document.getElementById('modeloEquipo')?.value || '',
+        pozo: document.getElementById('pozo')?.value || '',
+        recomendacion: document.getElementById('recomendacion')?.value || '',
+        inclinacion: document.getElementById('inclinacion')?.value || '',
+        azimut: document.getElementById('azimut')?.value || '',
+        largoProgramado: document.getElementById('largoProgramado')?.value || '',
+        jefeFaena: document.getElementById('jefeFaena')?.value || '',
+        asesorTecnico: document.getElementById('asesorTecnico')?.value || '',
+        casingMetros: document.getElementById('casingMetros')?.value || '',
+        casingDiametro: document.getElementById('casingDiametro')?.value || '',
+        observaciones: document.getElementById('observaciones')?.value || '',
+        supervisores: Array.from(document.querySelectorAll('.input-supervisor')).map(i => i.value),
+        operadores: Array.from(document.querySelectorAll('.input-operador')).map(i => i.value),
+        actividades: Array.from(document.querySelectorAll('#bodyActividades tr')).map(tr => ({
+            desde: tr.querySelector('.act-desde')?.value || '',
+            hasta: tr.querySelector('.act-hasta')?.value || '',
+            codigo: tr.querySelector('.act-codigo')?.value || ''
+        })),
+        perforacion: Array.from(document.querySelectorAll('#bodyPerforacion tr')).map(tr => ({
+            desde: tr.querySelector('.perf-desde')?.value || '',
+            hasta: tr.querySelector('.perf-hasta')?.value || '',
+            avance: tr.querySelector('.perf-avance')?.value || '',
+            diametro: tr.querySelector('.perf-diametro')?.value || ''
+        }))
+    };
 
-  const borrador = {
-    empresa: document.getElementById('empresa')?.value || '',
-    proyecto: document.getElementById('proyecto')?.value || '',
-    fecha: document.getElementById('fecha')?.value || '',
-    turno: document.getElementById('turno')?.value || '',
-    sonda: sondaVal,
-    modeloEquipo: document.getElementById('modeloEquipo')?.value || '',
-    pozo: document.getElementById('pozo')?.value || '',
-    recomendacion: document.getElementById('recomendacion')?.value || '',
-    inclinacion: document.getElementById('inclinacion')?.value || '',
-    azimut: document.getElementById('azimut')?.value || '',
-    largoProgramado: document.getElementById('largoProgramado')?.value || '',
-    jefeFaena: document.getElementById('jefeFaena')?.value || '',
-    asesorTecnico: document.getElementById('asesorTecnico')?.value || '',
-    casingMetros: document.getElementById('casingMetros')?.value || '',
-    casingDiametro: document.getElementById('casingDiametro')?.value || '',
-    observaciones: document.getElementById('observaciones')?.value || '',
-    
-    // Capturar supervisores y operadores
-    supervisores: Array.from(document.querySelectorAll('.input-supervisor')).map(i => i.value.trim()).filter(Boolean),
-    operadores: Array.from(document.querySelectorAll('.input-operador')).map(i => i.value.trim()).filter(Boolean),
-    
-    // Capturar tablas
-    actividades: Array.from(document.querySelectorAll('#bodyActividades tr')).map(tr => ({
-      desde: tr.querySelector('.act-desde')?.value || '',
-      hasta: tr.querySelector('.act-hasta')?.value || '',
-      codigo: tr.querySelector('.act-codigo')?.value || ''
-    })),
-    perforacion: Array.from(document.querySelectorAll('#bodyPerforacion tr')).map(tr => ({
-      desde: tr.querySelector('.perf-desde')?.value || '',
-      hasta: tr.querySelector('.perf-hasta')?.value || '',
-      avance: tr.querySelector('.perf-avance')?.value || '',
-      diametro: tr.querySelector('.perf-diametro')?.value || ''
-    }))
-  };
-
-  // Guardar en localStorage usando la sonda como parte del nombre de la llave
-  localStorage.setItem(`borrador_sonda_${sondaVal}`, JSON.stringify(borrador));
+    localStorage.setItem('borrador_reporte_lomas', JSON.stringify(borrador));
 }
 
-// Función para cargar el borrador de la sonda seleccionada
-function cargarBorradorPorSonda() {
-  const sondaSelect = document.getElementById('sonda');
-  const sondaVal = sondaSelect ? sondaSelect.value.trim() : '';
-  
-  if (!sondaVal || sondaVal.includes('Seleccionar')) return;
+document.getElementById('foracoForm').addEventListener('input', activarAutoGuardado);
+document.getElementById('foracoForm').addEventListener('change', activarAutoGuardado);
 
-  const rawData = localStorage.getItem(`borrador_sonda_${sondaVal}`);
-  
-  // Limpiar campos primero para evitar que queden datos de otra sonda
-  const camposEstaticos = ['empresa', 'proyecto', 'fecha', 'turno', 'modeloEquipo', 'pozo', 'recomendacion', 'inclinacion', 'azimut', 'largoProgramado', 'jefeFaena', 'asesorTecnico', 'casingMetros', 'casingDiametro', 'observaciones'];
-  camposEstaticos.forEach(id => {
-    const el = document.getElementById(id);
-    if (el) el.value = '';
-  });
-
-  if (!rawData) {
-    console.log(`No hay borrador previo para la sonda: ${sondaVal}`);
-    return;
-  }
-
-  try {
-    const data = JSON.parse(rawData);
-    
-    // Rellenar campos estáticos con los datos guardados
-    camposEstaticos.forEach(id => {
-      const el = document.getElementById(id);
-      if (el && data[id] !== undefined) el.value = data[id];
-    });
-
-    if (data.pozo && typeof agregarPozoManual === 'function') {
-      agregarPozoManual(data.pozo);
+window.addEventListener('DOMContentLoaded', () => {
+    const rawData = localStorage.getItem('borrador_reporte_lomas');
+    if (rawData) {
+        cargarBorradorSilencioso();
     }
-    
-    console.log(`Borrador cargado con éxito para la sonda: ${sondaVal}`);
-  } catch (e) {
-    console.error("Error al cargar borrador de la sonda:", e);
-  }
-}
-                                           
+});
+                                            
 function cargarBorradorSilencioso() {
     try {
         const rawData = localStorage.getItem('borrador_reporte_lomas');
@@ -1601,149 +1570,11 @@ document.addEventListener('DOMContentLoaded', async () => {
         console.error('Error al cargar datos del JSON:', err);
     }
 
-// Auto-completar Modelo de Equipo y memoria independiente total por Sonda
-let sondaSeleccionadaAnterior = document.getElementById('sonda')?.value || '';
-
-const selectSonda = document.getElementById('sonda');
-if (selectSonda) {
-  selectSonda.addEventListener('focus', () => {
-    sondaSeleccionadaAnterior = selectSonda.value;
-  });
-
-  selectSonda.addEventListener('change', () => {
-    const sondaNueva = selectSonda.value;
-
-    // 1. GUARDAR: Empaquetar ABSOLUTAMENTE TODO de la sonda anterior
-    if (sondaSeleccionadaAnterior && !sondaSeleccionadaAnterior.includes('Seleccionar')) {
-      const borradorCompleto = {
-        empresa: document.getElementById('empresa')?.value || '',
-        proyecto: document.getElementById('proyecto')?.value || '',
-        fecha: document.getElementById('fecha')?.value || '',
-        turno: document.getElementById('turno')?.value || '',
-        modeloEquipo: document.getElementById('modeloEquipo')?.value || '',
-        pozo: document.getElementById('pozo')?.value || '',
-        recomendacion: document.getElementById('recomendacion')?.value || '',
-        inclinacion: document.getElementById('inclinacion')?.value || '',
-        azimut: document.getElementById('azimut')?.value || '',
-        largoProgramado: document.getElementById('largoProgramado')?.value || '',
-        jefeFaena: document.getElementById('jefeFaena')?.value || '',
-        asesorTecnico: document.getElementById('asesorTecnico')?.value || '',
-        casingMetros: document.getElementById('casingMetros')?.value || '',
-        casingDiametro: document.getElementById('casingDiametro')?.value || '',
-        observaciones: document.getElementById('observaciones')?.value || '',
-        
-        // Listas de supervisores y operadores
-        supervisores: Array.from(document.querySelectorAll('.input-supervisor')).map(i => i.value).filter(Boolean),
-        operadores: Array.from(document.querySelectorAll('.input-operador')).map(i => i.value).filter(Boolean),
-        
-        // Tramos de perforación
-        perforacion: Array.from(document.querySelectorAll('#bodyPerforacion tr')).map(tr => ({
-          desde: tr.querySelector('.perf-desde')?.value || '',
-          hasta: tr.querySelector('.perf-hasta')?.value || '',
-          avance: tr.querySelector('.perf-avance')?.value || '',
-          diametro: tr.querySelector('.perf-diametro')?.value || ''
-        })),
-        
-        // Detalle de actividades
-        actividades: Array.from(document.querySelectorAll('#bodyActividades tr')).map(tr => ({
-          desde: tr.querySelector('.act-desde')?.value || '',
-          hasta: tr.querySelector('.act-hasta')?.value || '',
-          codigo: tr.querySelector('.act-codigo')?.value || ''
-        }))
-      };
-      localStorage.setItem(`borrador_sonda_${sondaSeleccionadaAnterior}`, JSON.stringify(borradorCompleto));
+    // Auto-completar Modelo de Equipo al cambiar la Sonda
+    const selectSonda = document.getElementById('sonda');
+    if (selectSonda) {
+        selectSonda.addEventListener('change', actualizarModeloEquipo);
     }
-
-    // 2. ACTUALIZAR EQUIPO
-    if (typeof actualizarModeloEquipo === 'function') {
-      actualizarModeloEquipo();
-    }
-
-    // 3. CARGAR: Restaurar todo para la NUEVA sonda
-    const datosGuardados = localStorage.getItem(`borrador_sonda_${sondaNueva}`);
-
-    // Limpiar campos estáticos generales
-    const idsCampos = ['empresa', 'proyecto', 'fecha', 'turno', 'modeloEquipo', 'pozo', 'recomendacion', 'inclinacion', 'azimut', 'largoProgramado', 'jefeFaena', 'asesorTecnico', 'casingMetros', 'casingDiametro', 'observaciones'];
-    idsCampos.forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.value = '';
-    });
-
-    // Limpiar contenedores dinámicos de supervisores/operadores
-    const supContainer = document.getElementById('supervisoresLista');
-    if (supContainer) supContainer.innerHTML = '';
-    const opContainer = document.getElementById('operadoresLista');
-    if (opContainer) opContainer.innerHTML = '';
-
-    if (datosGuardados) {
-      try {
-        const parsed = JSON.parse(datosGuardados);
-        
-        // Rellenar campos estáticos
-        idsCampos.forEach(id => {
-          const el = document.getElementById(id);
-          if (el && parsed[id] !== undefined) {
-            el.value = parsed[id];
-          }
-        });
-
-        // Pozo
-        if (parsed.pozo && typeof agregarPozoManual === 'function') {
-          agregarPozoManual(parsed.pozo);
-        }
-
-        // Restaurar supervisores guardados
-        if (parsed.supervisores && Array.isArray(parsed.supervisores) && typeof agregarSupervisor === 'function') {
-          parsed.supervisores.forEach(sup => agregarSupervisor(sup));
-        }
-
-        // Restaurar operadores guardados
-        if (parsed.operadores && Array.isArray(parsed.operadores) && typeof agregarOperador === 'function') {
-          parsed.operadores.forEach(op => agregarOperador(op));
-        }
-
-        // Restaurar tabla de perforación
-        if (parsed.perforacion && Array.isArray(parsed.perforacion) && typeof agregarFilaPerforacion === 'function') {
-          const bodyPerf = document.getElementById('bodyPerforacion');
-          if (bodyPerf) bodyPerf.innerHTML = '';
-          parsed.perforacion.forEach(p => {
-            agregarFilaPerforacion();
-            const trs = bodyPerf.querySelectorAll('tr');
-            const ultimaTr = trs[trs.length - 1];
-            if (ultimaTr) {
-              if (ultimaTr.querySelector('.perf-desde')) ultimaTr.querySelector('.perf-desde').value = p.desde;
-              if (ultimaTr.querySelector('.perf-hasta')) ultimaTr.querySelector('.perf-hasta').value = p.hasta;
-              if (ultimaTr.querySelector('.perf-avance')) ultimaTr.querySelector('.perf-avance').value = p.avance;
-              if (ultimaTr.querySelector('.perf-diametro')) ultimaTr.querySelector('.perf-diametro').value = p.diametro;
-            }
-          });
-        }
-
-        // Restaurar tabla de actividades
-        if (parsed.actividades && Array.isArray(parsed.actividades) && typeof agregarFilaActividad === 'function') {
-          const bodyAct = document.getElementById('bodyActividades');
-          if (bodyAct) bodyAct.innerHTML = '';
-          parsed.actividades.forEach(a => {
-            agregarFilaActividad();
-            const trs = bodyAct.querySelectorAll('tr');
-            const ultimaTr = trs[trs.length - 1];
-            if (ultimaTr) {
-              if (ultimaTr.querySelector('.act-desde')) ultimaTr.querySelector('.act-desde').value = a.desde;
-              if (ultimaTr.querySelector('.act-hasta')) ultimaTr.querySelector('.act-hasta').value = a.hasta;
-              if (ultimaTr.querySelector('.act-codigo')) ultimaTr.querySelector('.act-codigo').value = a.codigo;
-            }
-          });
-        }
-
-      } catch (e) {
-        console.error("Error al restaurar el borrador completo:", e);
-      }
-    }
-
-    // 4. Actualizar referencia
-    sondaSeleccionadaAnterior = sondaNueva;
-  });
-}
 
     // Auto-completar Azimut, Inclinación, Recomendación y Largo al seleccionar un Pozo
     const selectPozo = document.getElementById('pozo');
