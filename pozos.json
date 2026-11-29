@@ -4,6 +4,10 @@
             "modelo": "EDM-2000",
             "metodo": "DDH"
         },
+        "EDM95K-108": {
+            "modelo": "EDM-95",
+            "metodo": "RC"
+        },
         "EDM95K-109": {
             "modelo": "EDM-95",
             "metodo": "RC"
@@ -11,6 +15,10 @@
         "SCHRAMM-107": {
             "modelo": "SCHRAMM T685W",
             "metodo": "RC"
+        },
+        "LF-230-58": {
+            "modelo": "Boart LongYear",
+            "metodo": "DDH"
         }
     },
     "pozos": {
