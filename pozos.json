@@ -4,10 +4,6 @@
             "modelo": "EDM-2000",
             "metodo": "DDH"
         },
-        "EDM-5649": {
-            "modelo": "EDM-2000",
-            "metodo": "DDH"
-        },
         "EDM95K-108": {
             "modelo": "EDM-95",
             "metodo": "RC"
@@ -20,32 +16,18 @@
             "modelo": "SCHRAMM T685W",
             "metodo": "RC"
         },
-        "SCHRAMM-106": {
-            "modelo": "SCHRAMM T685W",
-            "metodo": "RC"
-        },
-        "EDM-MP-104": {
-            "modelo": "EDM-2000-MP",
-            "metodo": "RC"
-        },
-        "LF-90": {
-            "modelo": "UDR",
-            "metodo": "DDH"
-        },
-        "VD8000-22": {
-            "modelo": "AVD VD8000",
-            "metodo": "RC"
-        },
-        "VD8000-21": {
-            "modelo": "AVD VD8000",
-            "metodo": "RC"
-        },
-        "LF-90-56": {
-            "modelo": "UDR",
+        "LF-230-58": {
+            "modelo": "Boart LongYear",
             "metodo": "DDH"
         }
     },
     "pozos": {
+        "ENR-031": {
+            "azimut": 145.0,
+            "inclinacion": -80.0,
+            "recom": "BR_ESP26_N_REC_019",
+            "largoProgramado": 500.0
+        },
         "ENR-023": {
             "azimut": 340.0,
             "inclinacion": -80.0,
@@ -56,7 +38,7 @@
             "azimut": 145.0,
             "inclinacion": -85.0,
             "recom": "BR_ESP26_N_REC_002",
-            "largoProgramado": 500.0
+            "largoProgramado": 520.0
         },
         "ENR-029": {
             "azimut": 145.0,
@@ -64,22 +46,10 @@
             "recom": "BR_ESP26_N_REC_017",
             "largoProgramado": 500.0
         },
-        "ENR-024": {
-            "azimut": 320.0,
-            "inclinacion": -80.0,
-            "recom": "BR_ESP26_N_REC_012A",
-            "largoProgramado": 500.0
-        },
-        "FD-108": {
-            "azimut": 0.0,
-            "inclinacion": -90.0,
-            "recom": "LB2_GEOT26_REC_011",
-            "largoProgramado": 200.0
-        },
-        "ENR-025": {
+        "ENR-030": {
             "azimut": 145.0,
             "inclinacion": -80.0,
-            "recom": "BR_ESP26_N_REC_015",
+            "recom": "BR_ESP26_N_REC_018",
             "largoProgramado": 500.0
         },
         "LR-1599": {
@@ -106,14 +76,1744 @@
             "recom": "BR_ESP26_N_REC_004",
             "largoProgramado": 500.0
         },
+        "END-008": {
+            "azimut": 210.0,
+            "inclinacion": -80.0,
+            "recom": "BR_GEOM26_EN_REC_003",
+            "largoProgramado": 500.0
+        },
         "ENR-028": {
             "azimut": 145.0,
             "inclinacion": -80.0,
             "recom": "BR_ESP26_N_REC_014",
             "largoProgramado": 500.0
+        },
+        "END-007": {
+            "azimut": 145.0,
+            "inclinacion": -80.0,
+            "recom": "BR_GEOM26_EN_REC_002",
+            "largoProgramado": 500.0
         }
     },
     "muestras_rc": {
+        "ENR-031": [
+            {
+                "Muestra": 138788,
+                "Desde": 0.0,
+                "Hasta": 2.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138789,
+                "Desde": 2.0,
+                "Hasta": 4.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138790,
+                "Desde": 4.0,
+                "Hasta": 6.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138791,
+                "Desde": 6.0,
+                "Hasta": 8.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138792,
+                "Desde": 8.0,
+                "Hasta": 10.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138793,
+                "Desde": 10.0,
+                "Hasta": 12.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138794,
+                "Desde": 12.0,
+                "Hasta": 14.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138795,
+                "Desde": 14.0,
+                "Hasta": 16.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138796,
+                "Desde": 14.0,
+                "Hasta": 16.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138797,
+                "Desde": 16.0,
+                "Hasta": 18.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138798,
+                "Desde": 18.0,
+                "Hasta": 20.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138799,
+                "Desde": 20.0,
+                "Hasta": 22.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138800,
+                "Desde": 22.0,
+                "Hasta": 24.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138801,
+                "Desde": 24.0,
+                "Hasta": 26.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138802,
+                "Desde": 26.0,
+                "Hasta": 28.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138803,
+                "Desde": 26.0,
+                "Hasta": 28.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138804,
+                "Desde": 28.0,
+                "Hasta": 30.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138805,
+                "Desde": 30.0,
+                "Hasta": 32.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138806,
+                "Desde": 32.0,
+                "Hasta": 34.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138807,
+                "Desde": 34.0,
+                "Hasta": 36.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138808,
+                "Desde": 34.0,
+                "Hasta": 36.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138809,
+                "Desde": 36.0,
+                "Hasta": 38.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138810,
+                "Desde": 38.0,
+                "Hasta": 40.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138811,
+                "Desde": 40.0,
+                "Hasta": 42.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138812,
+                "Desde": 42.0,
+                "Hasta": 44.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138813,
+                "Desde": 44.0,
+                "Hasta": 46.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138814,
+                "Desde": 46.0,
+                "Hasta": 48.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138815,
+                "Desde": 48.0,
+                "Hasta": 50.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138816,
+                "Desde": 50.0,
+                "Hasta": 52.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138817,
+                "Desde": 52.0,
+                "Hasta": 54.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138818,
+                "Desde": 52.0,
+                "Hasta": 54.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138819,
+                "Desde": 54.0,
+                "Hasta": 56.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138820,
+                "Desde": 56.0,
+                "Hasta": 58.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138821,
+                "Desde": 58.0,
+                "Hasta": 60.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138822,
+                "Desde": 60.0,
+                "Hasta": 62.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138823,
+                "Desde": 62.0,
+                "Hasta": 64.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138824,
+                "Desde": 64.0,
+                "Hasta": 66.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138825,
+                "Desde": 66.0,
+                "Hasta": 68.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138826,
+                "Desde": 68.0,
+                "Hasta": 70.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138827,
+                "Desde": 70.0,
+                "Hasta": 72.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138828,
+                "Desde": 72.0,
+                "Hasta": 74.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138829,
+                "Desde": 72.0,
+                "Hasta": 74.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138830,
+                "Desde": 74.0,
+                "Hasta": 76.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138831,
+                "Desde": 74.0,
+                "Hasta": 76.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138832,
+                "Desde": 76.0,
+                "Hasta": 78.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138833,
+                "Desde": 78.0,
+                "Hasta": 80.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138834,
+                "Desde": 80.0,
+                "Hasta": 82.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138835,
+                "Desde": 82.0,
+                "Hasta": 84.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138836,
+                "Desde": 84.0,
+                "Hasta": 86.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138837,
+                "Desde": 86.0,
+                "Hasta": 88.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138838,
+                "Desde": 88.0,
+                "Hasta": 90.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138839,
+                "Desde": 90.0,
+                "Hasta": 92.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138840,
+                "Desde": 90.0,
+                "Hasta": 92.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138841,
+                "Desde": 92.0,
+                "Hasta": 94.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138842,
+                "Desde": 94.0,
+                "Hasta": 96.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138843,
+                "Desde": 96.0,
+                "Hasta": 98.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138844,
+                "Desde": 98.0,
+                "Hasta": 100.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138845,
+                "Desde": 100.0,
+                "Hasta": 102.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138846,
+                "Desde": 102.0,
+                "Hasta": 104.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138847,
+                "Desde": 104.0,
+                "Hasta": 106.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138848,
+                "Desde": 106.0,
+                "Hasta": 108.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138849,
+                "Desde": 108.0,
+                "Hasta": 110.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138850,
+                "Desde": 110.0,
+                "Hasta": 112.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138851,
+                "Desde": 110.0,
+                "Hasta": 112.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138852,
+                "Desde": 112.0,
+                "Hasta": 114.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138853,
+                "Desde": 114.0,
+                "Hasta": 116.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138854,
+                "Desde": 116.0,
+                "Hasta": 118.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138855,
+                "Desde": 118.0,
+                "Hasta": 120.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138856,
+                "Desde": 120.0,
+                "Hasta": 122.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138857,
+                "Desde": 122.0,
+                "Hasta": 124.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138858,
+                "Desde": 122.0,
+                "Hasta": 124.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138859,
+                "Desde": 124.0,
+                "Hasta": 126.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138860,
+                "Desde": 126.0,
+                "Hasta": 128.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138861,
+                "Desde": 128.0,
+                "Hasta": 130.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138862,
+                "Desde": 128.0,
+                "Hasta": 130.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138863,
+                "Desde": 130.0,
+                "Hasta": 132.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138864,
+                "Desde": 132.0,
+                "Hasta": 134.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138865,
+                "Desde": 134.0,
+                "Hasta": 136.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138866,
+                "Desde": 136.0,
+                "Hasta": 138.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138867,
+                "Desde": 138.0,
+                "Hasta": 140.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138868,
+                "Desde": 140.0,
+                "Hasta": 142.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138869,
+                "Desde": 142.0,
+                "Hasta": 144.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138870,
+                "Desde": 144.0,
+                "Hasta": 146.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138871,
+                "Desde": 146.0,
+                "Hasta": 148.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138872,
+                "Desde": 148.0,
+                "Hasta": 150.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138873,
+                "Desde": 148.0,
+                "Hasta": 150.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138874,
+                "Desde": 150.0,
+                "Hasta": 152.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138875,
+                "Desde": 152.0,
+                "Hasta": 154.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138876,
+                "Desde": 154.0,
+                "Hasta": 156.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138877,
+                "Desde": 156.0,
+                "Hasta": 158.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138878,
+                "Desde": 158.0,
+                "Hasta": 160.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138879,
+                "Desde": 160.0,
+                "Hasta": 162.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138880,
+                "Desde": 162.0,
+                "Hasta": 164.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138881,
+                "Desde": 164.0,
+                "Hasta": 166.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138882,
+                "Desde": 166.0,
+                "Hasta": 168.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138883,
+                "Desde": 166.0,
+                "Hasta": 168.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138884,
+                "Desde": 168.0,
+                "Hasta": 170.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138885,
+                "Desde": 170.0,
+                "Hasta": 172.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138886,
+                "Desde": 170.0,
+                "Hasta": 172.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138887,
+                "Desde": 172.0,
+                "Hasta": 174.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138888,
+                "Desde": 174.0,
+                "Hasta": 176.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138889,
+                "Desde": 176.0,
+                "Hasta": 178.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138890,
+                "Desde": 178.0,
+                "Hasta": 180.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138891,
+                "Desde": 180.0,
+                "Hasta": 182.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138892,
+                "Desde": 182.0,
+                "Hasta": 184.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138893,
+                "Desde": 184.0,
+                "Hasta": 186.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138894,
+                "Desde": 186.0,
+                "Hasta": 188.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138895,
+                "Desde": 186.0,
+                "Hasta": 188.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138896,
+                "Desde": 188.0,
+                "Hasta": 190.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138897,
+                "Desde": 190.0,
+                "Hasta": 192.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138898,
+                "Desde": 192.0,
+                "Hasta": 194.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138899,
+                "Desde": 194.0,
+                "Hasta": 196.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138900,
+                "Desde": 196.0,
+                "Hasta": 198.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138901,
+                "Desde": 198.0,
+                "Hasta": 200.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138902,
+                "Desde": 200.0,
+                "Hasta": 202.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138903,
+                "Desde": 202.0,
+                "Hasta": 204.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138904,
+                "Desde": 204.0,
+                "Hasta": 206.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138905,
+                "Desde": 204.0,
+                "Hasta": 206.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138906,
+                "Desde": 206.0,
+                "Hasta": 208.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138907,
+                "Desde": 208.0,
+                "Hasta": 210.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138908,
+                "Desde": 210.0,
+                "Hasta": 212.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138909,
+                "Desde": 212.0,
+                "Hasta": 214.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138910,
+                "Desde": 214.0,
+                "Hasta": 216.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138911,
+                "Desde": 216.0,
+                "Hasta": 218.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138912,
+                "Desde": 218.0,
+                "Hasta": 220.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138913,
+                "Desde": 218.0,
+                "Hasta": 220.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138914,
+                "Desde": 220.0,
+                "Hasta": 222.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138915,
+                "Desde": 222.0,
+                "Hasta": 224.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138916,
+                "Desde": 224.0,
+                "Hasta": 226.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138917,
+                "Desde": 224.0,
+                "Hasta": 226.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138918,
+                "Desde": 226.0,
+                "Hasta": 228.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138919,
+                "Desde": 228.0,
+                "Hasta": 230.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138920,
+                "Desde": 230.0,
+                "Hasta": 232.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138921,
+                "Desde": 232.0,
+                "Hasta": 234.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138922,
+                "Desde": 234.0,
+                "Hasta": 236.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138923,
+                "Desde": 236.0,
+                "Hasta": 238.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138924,
+                "Desde": 238.0,
+                "Hasta": 240.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138925,
+                "Desde": 240.0,
+                "Hasta": 242.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138926,
+                "Desde": 242.0,
+                "Hasta": 244.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138927,
+                "Desde": 242.0,
+                "Hasta": 244.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138928,
+                "Desde": 244.0,
+                "Hasta": 246.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138929,
+                "Desde": 246.0,
+                "Hasta": 248.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138930,
+                "Desde": 248.0,
+                "Hasta": 250.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138931,
+                "Desde": 250.0,
+                "Hasta": 252.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138932,
+                "Desde": 252.0,
+                "Hasta": 254.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138933,
+                "Desde": 254.0,
+                "Hasta": 256.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138934,
+                "Desde": 256.0,
+                "Hasta": 258.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138935,
+                "Desde": 258.0,
+                "Hasta": 260.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138936,
+                "Desde": 260.0,
+                "Hasta": 262.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138937,
+                "Desde": 262.0,
+                "Hasta": 264.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138938,
+                "Desde": 262.0,
+                "Hasta": 264.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138939,
+                "Desde": 264.0,
+                "Hasta": 266.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138940,
+                "Desde": 266.0,
+                "Hasta": 268.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138941,
+                "Desde": 266.0,
+                "Hasta": 268.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138942,
+                "Desde": 268.0,
+                "Hasta": 270.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138943,
+                "Desde": 270.0,
+                "Hasta": 272.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138944,
+                "Desde": 272.0,
+                "Hasta": 274.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138945,
+                "Desde": 274.0,
+                "Hasta": 276.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138946,
+                "Desde": 276.0,
+                "Hasta": 278.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138947,
+                "Desde": 278.0,
+                "Hasta": 280.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138948,
+                "Desde": 280.0,
+                "Hasta": 282.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138949,
+                "Desde": 280.0,
+                "Hasta": 282.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138950,
+                "Desde": 282.0,
+                "Hasta": 284.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138951,
+                "Desde": 284.0,
+                "Hasta": 286.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138952,
+                "Desde": 286.0,
+                "Hasta": 288.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138953,
+                "Desde": 288.0,
+                "Hasta": 290.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138954,
+                "Desde": 290.0,
+                "Hasta": 292.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138955,
+                "Desde": 292.0,
+                "Hasta": 294.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138956,
+                "Desde": 294.0,
+                "Hasta": 296.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138957,
+                "Desde": 296.0,
+                "Hasta": 298.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138958,
+                "Desde": 298.0,
+                "Hasta": 300.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138959,
+                "Desde": 300.0,
+                "Hasta": 302.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138960,
+                "Desde": 300.0,
+                "Hasta": 302.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138961,
+                "Desde": 302.0,
+                "Hasta": 304.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138962,
+                "Desde": 304.0,
+                "Hasta": 306.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138963,
+                "Desde": 306.0,
+                "Hasta": 308.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138964,
+                "Desde": 308.0,
+                "Hasta": 310.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138965,
+                "Desde": 310.0,
+                "Hasta": 312.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138966,
+                "Desde": 312.0,
+                "Hasta": 314.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138967,
+                "Desde": 314.0,
+                "Hasta": 316.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138968,
+                "Desde": 314.0,
+                "Hasta": 316.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138969,
+                "Desde": 316.0,
+                "Hasta": 318.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138970,
+                "Desde": 318.0,
+                "Hasta": 320.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138971,
+                "Desde": 318.0,
+                "Hasta": 320.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138972,
+                "Desde": 320.0,
+                "Hasta": 322.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138973,
+                "Desde": 322.0,
+                "Hasta": 324.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138974,
+                "Desde": 324.0,
+                "Hasta": 326.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138975,
+                "Desde": 326.0,
+                "Hasta": 328.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138976,
+                "Desde": 328.0,
+                "Hasta": 330.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138977,
+                "Desde": 330.0,
+                "Hasta": 332.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138978,
+                "Desde": 332.0,
+                "Hasta": 334.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138979,
+                "Desde": 334.0,
+                "Hasta": 336.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138980,
+                "Desde": 336.0,
+                "Hasta": 338.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138981,
+                "Desde": 338.0,
+                "Hasta": 340.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138982,
+                "Desde": 338.0,
+                "Hasta": 340.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138983,
+                "Desde": 340.0,
+                "Hasta": 342.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138984,
+                "Desde": 342.0,
+                "Hasta": 344.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138985,
+                "Desde": 344.0,
+                "Hasta": 346.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138986,
+                "Desde": 346.0,
+                "Hasta": 348.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138987,
+                "Desde": 348.0,
+                "Hasta": 350.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138988,
+                "Desde": 350.0,
+                "Hasta": 352.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138989,
+                "Desde": 352.0,
+                "Hasta": 354.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138990,
+                "Desde": 354.0,
+                "Hasta": 356.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138991,
+                "Desde": 356.0,
+                "Hasta": 358.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138992,
+                "Desde": 356.0,
+                "Hasta": 358.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138993,
+                "Desde": 358.0,
+                "Hasta": 360.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138994,
+                "Desde": 360.0,
+                "Hasta": 362.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138995,
+                "Desde": 362.0,
+                "Hasta": 364.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138996,
+                "Desde": 362.0,
+                "Hasta": 364.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138997,
+                "Desde": 364.0,
+                "Hasta": 366.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138998,
+                "Desde": 366.0,
+                "Hasta": 368.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138999,
+                "Desde": 368.0,
+                "Hasta": 370.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139000,
+                "Desde": 370.0,
+                "Hasta": 372.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139001,
+                "Desde": 372.0,
+                "Hasta": 374.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139002,
+                "Desde": 374.0,
+                "Hasta": 376.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139003,
+                "Desde": 376.0,
+                "Hasta": 378.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139004,
+                "Desde": 376.0,
+                "Hasta": 378.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 139005,
+                "Desde": 378.0,
+                "Hasta": 380.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139006,
+                "Desde": 380.0,
+                "Hasta": 382.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139007,
+                "Desde": 382.0,
+                "Hasta": 384.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139008,
+                "Desde": 384.0,
+                "Hasta": 386.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139009,
+                "Desde": 386.0,
+                "Hasta": 388.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139010,
+                "Desde": 388.0,
+                "Hasta": 390.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139011,
+                "Desde": 390.0,
+                "Hasta": 392.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139012,
+                "Desde": 392.0,
+                "Hasta": 394.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139013,
+                "Desde": 394.0,
+                "Hasta": 396.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 139014,
+                "Desde": 394.0,
+                "Hasta": 396.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 139015,
+                "Desde": 396.0,
+                "Hasta": 398.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139016,
+                "Desde": 398.0,
+                "Hasta": 400.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139017,
+                "Desde": 400.0,
+                "Hasta": 402.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139018,
+                "Desde": 402.0,
+                "Hasta": 404.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139019,
+                "Desde": 404.0,
+                "Hasta": 406.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139020,
+                "Desde": 406.0,
+                "Hasta": 408.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139021,
+                "Desde": 408.0,
+                "Hasta": 410.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139022,
+                "Desde": 410.0,
+                "Hasta": 412.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139023,
+                "Desde": 410.0,
+                "Hasta": 412.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 139024,
+                "Desde": 412.0,
+                "Hasta": 414.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139025,
+                "Desde": 414.0,
+                "Hasta": 416.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139026,
+                "Desde": 414.0,
+                "Hasta": 416.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 139027,
+                "Desde": 416.0,
+                "Hasta": 418.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139028,
+                "Desde": 418.0,
+                "Hasta": 420.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139029,
+                "Desde": 420.0,
+                "Hasta": 422.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139030,
+                "Desde": 422.0,
+                "Hasta": 424.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139031,
+                "Desde": 424.0,
+                "Hasta": 426.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139032,
+                "Desde": 426.0,
+                "Hasta": 428.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139033,
+                "Desde": 428.0,
+                "Hasta": 430.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139034,
+                "Desde": 430.0,
+                "Hasta": 432.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139035,
+                "Desde": 432.0,
+                "Hasta": 434.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 139036,
+                "Desde": 432.0,
+                "Hasta": 434.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 139037,
+                "Desde": 434.0,
+                "Hasta": 436.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139038,
+                "Desde": 436.0,
+                "Hasta": 438.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139039,
+                "Desde": 438.0,
+                "Hasta": 440.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139040,
+                "Desde": 440.0,
+                "Hasta": 442.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139041,
+                "Desde": 442.0,
+                "Hasta": 444.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139042,
+                "Desde": 444.0,
+                "Hasta": 446.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139043,
+                "Desde": 446.0,
+                "Hasta": 448.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139044,
+                "Desde": 448.0,
+                "Hasta": 450.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139045,
+                "Desde": 450.0,
+                "Hasta": 452.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139046,
+                "Desde": 452.0,
+                "Hasta": 454.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139047,
+                "Desde": 452.0,
+                "Hasta": 454.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 139048,
+                "Desde": 454.0,
+                "Hasta": 456.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139049,
+                "Desde": 456.0,
+                "Hasta": 458.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139050,
+                "Desde": 458.0,
+                "Hasta": 460.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139051,
+                "Desde": 458.0,
+                "Hasta": 460.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 139052,
+                "Desde": 460.0,
+                "Hasta": 462.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139053,
+                "Desde": 462.0,
+                "Hasta": 464.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139054,
+                "Desde": 464.0,
+                "Hasta": 466.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139055,
+                "Desde": 466.0,
+                "Hasta": 468.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139056,
+                "Desde": 468.0,
+                "Hasta": 470.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139057,
+                "Desde": 470.0,
+                "Hasta": 472.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 139058,
+                "Desde": 470.0,
+                "Hasta": 472.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 139059,
+                "Desde": 472.0,
+                "Hasta": 474.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139060,
+                "Desde": 474.0,
+                "Hasta": 476.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139061,
+                "Desde": 476.0,
+                "Hasta": 478.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139062,
+                "Desde": 478.0,
+                "Hasta": 480.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139063,
+                "Desde": 480.0,
+                "Hasta": 482.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139064,
+                "Desde": 482.0,
+                "Hasta": 484.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139065,
+                "Desde": 484.0,
+                "Hasta": 486.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139066,
+                "Desde": 486.0,
+                "Hasta": 488.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139067,
+                "Desde": 488.0,
+                "Hasta": 490.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139068,
+                "Desde": 490.0,
+                "Hasta": 492.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139069,
+                "Desde": 490.0,
+                "Hasta": 492.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 139070,
+                "Desde": 492.0,
+                "Hasta": 494.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139071,
+                "Desde": 494.0,
+                "Hasta": 496.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139072,
+                "Desde": 496.0,
+                "Hasta": 498.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 139073,
+                "Desde": 498.0,
+                "Hasta": 500.0,
+                "QAQC": ""
+            }
+        ],
         "ENR-023": [
             {
                 "Muestra": 137121,
@@ -3550,3095 +5250,1719 @@
                 "QAQC": ""
             }
         ],
-        "ENR-024": [
+        "ENR-030": [
             {
-                "Muestra": 136429,
-                "Desde": 100.0,
-                "Hasta": 102.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136430,
-                "Desde": 100.0,
-                "Hasta": 102.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136431,
-                "Desde": 102.0,
-                "Hasta": 104.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136432,
-                "Desde": 104.0,
-                "Hasta": 106.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136433,
-                "Desde": 106.0,
-                "Hasta": 108.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136434,
-                "Desde": 108.0,
-                "Hasta": 110.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136435,
-                "Desde": 110.0,
-                "Hasta": 112.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136436,
-                "Desde": 110.0,
-                "Hasta": 112.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136437,
-                "Desde": 112.0,
-                "Hasta": 114.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136438,
-                "Desde": 114.0,
-                "Hasta": 116.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136439,
-                "Desde": 116.0,
-                "Hasta": 118.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136440,
-                "Desde": 118.0,
-                "Hasta": 120.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136441,
-                "Desde": 120.0,
-                "Hasta": 122.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136442,
-                "Desde": 122.0,
-                "Hasta": 124.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136443,
-                "Desde": 124.0,
-                "Hasta": 126.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136444,
-                "Desde": 126.0,
-                "Hasta": 128.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136445,
-                "Desde": 128.0,
-                "Hasta": 130.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136446,
-                "Desde": 128.0,
-                "Hasta": 130.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136447,
-                "Desde": 130.0,
-                "Hasta": 132.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136448,
-                "Desde": 132.0,
-                "Hasta": 134.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136449,
-                "Desde": 134.0,
-                "Hasta": 136.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136450,
-                "Desde": 136.0,
-                "Hasta": 138.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136451,
-                "Desde": 138.0,
-                "Hasta": 140.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136452,
-                "Desde": 140.0,
-                "Hasta": 142.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136453,
-                "Desde": 142.0,
-                "Hasta": 144.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136454,
-                "Desde": 144.0,
-                "Hasta": 146.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136455,
-                "Desde": 146.0,
-                "Hasta": 148.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136456,
-                "Desde": 148.0,
-                "Hasta": 150.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136457,
-                "Desde": 148.0,
-                "Hasta": 150.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136458,
-                "Desde": 150.0,
-                "Hasta": 152.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136459,
-                "Desde": 152.0,
-                "Hasta": 154.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136460,
-                "Desde": 152.0,
-                "Hasta": 154.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136461,
-                "Desde": 154.0,
-                "Hasta": 156.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136462,
-                "Desde": 156.0,
-                "Hasta": 158.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136463,
-                "Desde": 158.0,
-                "Hasta": 160.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136464,
-                "Desde": 160.0,
-                "Hasta": 162.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136465,
-                "Desde": 162.0,
-                "Hasta": 164.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136466,
-                "Desde": 164.0,
-                "Hasta": 166.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136467,
-                "Desde": 166.0,
-                "Hasta": 168.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136468,
-                "Desde": 166.0,
-                "Hasta": 168.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136469,
-                "Desde": 168.0,
-                "Hasta": 170.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136470,
-                "Desde": 170.0,
-                "Hasta": 172.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136471,
-                "Desde": 172.0,
-                "Hasta": 174.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136472,
-                "Desde": 174.0,
-                "Hasta": 176.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136473,
-                "Desde": 176.0,
-                "Hasta": 178.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136474,
-                "Desde": 178.0,
-                "Hasta": 180.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136475,
-                "Desde": 180.0,
-                "Hasta": 182.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136476,
-                "Desde": 182.0,
-                "Hasta": 184.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136477,
-                "Desde": 184.0,
-                "Hasta": 186.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136478,
-                "Desde": 186.0,
-                "Hasta": 188.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136479,
-                "Desde": 186.0,
-                "Hasta": 188.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136480,
-                "Desde": 188.0,
-                "Hasta": 190.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136481,
-                "Desde": 190.0,
-                "Hasta": 192.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136482,
-                "Desde": 192.0,
-                "Hasta": 194.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136483,
-                "Desde": 194.0,
-                "Hasta": 196.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136484,
-                "Desde": 196.0,
-                "Hasta": 198.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136485,
-                "Desde": 198.0,
-                "Hasta": 200.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136486,
-                "Desde": 200.0,
-                "Hasta": 202.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136487,
-                "Desde": 202.0,
-                "Hasta": 204.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136488,
-                "Desde": 204.0,
-                "Hasta": 206.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136489,
-                "Desde": 204.0,
-                "Hasta": 206.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136490,
-                "Desde": 206.0,
-                "Hasta": 208.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136491,
-                "Desde": 206.0,
-                "Hasta": 208.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136492,
-                "Desde": 208.0,
-                "Hasta": 210.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136493,
-                "Desde": 210.0,
-                "Hasta": 212.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136494,
-                "Desde": 212.0,
-                "Hasta": 214.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136495,
-                "Desde": 214.0,
-                "Hasta": 216.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136496,
-                "Desde": 216.0,
-                "Hasta": 218.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136497,
-                "Desde": 218.0,
-                "Hasta": 220.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136498,
-                "Desde": 220.0,
-                "Hasta": 222.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136499,
-                "Desde": 222.0,
-                "Hasta": 224.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136500,
-                "Desde": 224.0,
-                "Hasta": 226.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136501,
-                "Desde": 224.0,
-                "Hasta": 226.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136502,
-                "Desde": 226.0,
-                "Hasta": 228.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136503,
-                "Desde": 228.0,
-                "Hasta": 230.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136504,
-                "Desde": 230.0,
-                "Hasta": 232.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136505,
-                "Desde": 232.0,
-                "Hasta": 234.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136506,
-                "Desde": 234.0,
-                "Hasta": 236.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136507,
-                "Desde": 236.0,
-                "Hasta": 238.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136508,
-                "Desde": 238.0,
-                "Hasta": 240.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136509,
-                "Desde": 240.0,
-                "Hasta": 242.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136510,
-                "Desde": 242.0,
-                "Hasta": 244.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136511,
-                "Desde": 242.0,
-                "Hasta": 244.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136512,
-                "Desde": 244.0,
-                "Hasta": 246.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136513,
-                "Desde": 246.0,
-                "Hasta": 248.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136514,
-                "Desde": 248.0,
-                "Hasta": 250.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136515,
-                "Desde": 250.0,
-                "Hasta": 252.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136516,
-                "Desde": 252.0,
-                "Hasta": 254.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136517,
-                "Desde": 254.0,
-                "Hasta": 256.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136518,
-                "Desde": 256.0,
-                "Hasta": 258.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136519,
-                "Desde": 256.0,
-                "Hasta": 258.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136520,
-                "Desde": 258.0,
-                "Hasta": 260.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136521,
-                "Desde": 260.0,
-                "Hasta": 262.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136522,
-                "Desde": 262.0,
-                "Hasta": 264.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136523,
-                "Desde": 262.0,
-                "Hasta": 264.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136524,
-                "Desde": 264.0,
-                "Hasta": 266.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136525,
-                "Desde": 266.0,
-                "Hasta": 268.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136526,
-                "Desde": 268.0,
-                "Hasta": 270.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136527,
-                "Desde": 270.0,
-                "Hasta": 272.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136528,
-                "Desde": 272.0,
-                "Hasta": 274.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136529,
-                "Desde": 274.0,
-                "Hasta": 276.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136530,
-                "Desde": 276.0,
-                "Hasta": 278.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136531,
-                "Desde": 278.0,
-                "Hasta": 280.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136532,
-                "Desde": 280.0,
-                "Hasta": 282.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136533,
-                "Desde": 280.0,
-                "Hasta": 282.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136534,
-                "Desde": 282.0,
-                "Hasta": 284.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136535,
-                "Desde": 284.0,
-                "Hasta": 286.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136536,
-                "Desde": 286.0,
-                "Hasta": 288.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136537,
-                "Desde": 288.0,
-                "Hasta": 290.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136538,
-                "Desde": 290.0,
-                "Hasta": 292.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136539,
-                "Desde": 292.0,
-                "Hasta": 294.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136540,
-                "Desde": 294.0,
-                "Hasta": 296.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136541,
-                "Desde": 296.0,
-                "Hasta": 298.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136542,
-                "Desde": 298.0,
-                "Hasta": 300.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136543,
-                "Desde": 300.0,
-                "Hasta": 302.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136544,
-                "Desde": 300.0,
-                "Hasta": 302.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136545,
-                "Desde": 302.0,
-                "Hasta": 304.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136546,
-                "Desde": 304.0,
-                "Hasta": 306.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136547,
-                "Desde": 306.0,
-                "Hasta": 308.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136548,
-                "Desde": 308.0,
-                "Hasta": 310.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136549,
-                "Desde": 308.0,
-                "Hasta": 310.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136550,
-                "Desde": 310.0,
-                "Hasta": 312.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136551,
-                "Desde": 312.0,
-                "Hasta": 314.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136552,
-                "Desde": 314.0,
-                "Hasta": 316.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136553,
-                "Desde": 316.0,
-                "Hasta": 318.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136554,
-                "Desde": 318.0,
-                "Hasta": 320.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136555,
-                "Desde": 318.0,
-                "Hasta": 320.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136556,
-                "Desde": 320.0,
-                "Hasta": 322.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136557,
-                "Desde": 322.0,
-                "Hasta": 324.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136558,
-                "Desde": 324.0,
-                "Hasta": 326.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136559,
-                "Desde": 326.0,
-                "Hasta": 328.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136560,
-                "Desde": 328.0,
-                "Hasta": 330.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136561,
-                "Desde": 330.0,
-                "Hasta": 332.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136562,
-                "Desde": 332.0,
-                "Hasta": 334.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136563,
-                "Desde": 334.0,
-                "Hasta": 336.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136564,
-                "Desde": 336.0,
-                "Hasta": 338.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136565,
-                "Desde": 338.0,
-                "Hasta": 340.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136566,
-                "Desde": 338.0,
-                "Hasta": 340.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136567,
-                "Desde": 340.0,
-                "Hasta": 342.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136568,
-                "Desde": 342.0,
-                "Hasta": 344.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136569,
-                "Desde": 344.0,
-                "Hasta": 346.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136570,
-                "Desde": 346.0,
-                "Hasta": 348.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136571,
-                "Desde": 348.0,
-                "Hasta": 350.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136572,
-                "Desde": 350.0,
-                "Hasta": 352.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136573,
-                "Desde": 352.0,
-                "Hasta": 354.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136574,
-                "Desde": 354.0,
-                "Hasta": 356.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136575,
-                "Desde": 356.0,
-                "Hasta": 358.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136576,
-                "Desde": 356.0,
-                "Hasta": 358.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136577,
-                "Desde": 358.0,
-                "Hasta": 360.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136578,
-                "Desde": 360.0,
-                "Hasta": 362.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136579,
-                "Desde": 360.0,
-                "Hasta": 362.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136580,
-                "Desde": 362.0,
-                "Hasta": 364.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136581,
-                "Desde": 364.0,
-                "Hasta": 366.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136582,
-                "Desde": 366.0,
-                "Hasta": 368.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136583,
-                "Desde": 368.0,
-                "Hasta": 370.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136584,
-                "Desde": 370.0,
-                "Hasta": 372.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136585,
-                "Desde": 372.0,
-                "Hasta": 374.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136586,
-                "Desde": 374.0,
-                "Hasta": 376.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136587,
-                "Desde": 376.0,
-                "Hasta": 378.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136588,
-                "Desde": 376.0,
-                "Hasta": 378.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136589,
-                "Desde": 378.0,
-                "Hasta": 380.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136590,
-                "Desde": 380.0,
-                "Hasta": 382.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136591,
-                "Desde": 382.0,
-                "Hasta": 384.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136592,
-                "Desde": 384.0,
-                "Hasta": 386.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136593,
-                "Desde": 386.0,
-                "Hasta": 388.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136594,
-                "Desde": 388.0,
-                "Hasta": 390.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136595,
-                "Desde": 390.0,
-                "Hasta": 392.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136596,
-                "Desde": 392.0,
-                "Hasta": 394.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136597,
-                "Desde": 394.0,
-                "Hasta": 396.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136598,
-                "Desde": 394.0,
-                "Hasta": 396.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136599,
-                "Desde": 396.0,
-                "Hasta": 398.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136600,
-                "Desde": 398.0,
-                "Hasta": 400.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136601,
-                "Desde": 400.0,
-                "Hasta": 402.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136602,
-                "Desde": 402.0,
-                "Hasta": 404.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136603,
-                "Desde": 404.0,
-                "Hasta": 406.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136604,
-                "Desde": 406.0,
-                "Hasta": 408.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136605,
-                "Desde": 408.0,
-                "Hasta": 410.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136606,
-                "Desde": 410.0,
-                "Hasta": 412.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136607,
-                "Desde": 412.0,
-                "Hasta": 414.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136608,
-                "Desde": 412.0,
-                "Hasta": 414.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136609,
-                "Desde": 414.0,
-                "Hasta": 416.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136610,
-                "Desde": 414.0,
-                "Hasta": 416.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136611,
-                "Desde": 416.0,
-                "Hasta": 418.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136612,
-                "Desde": 418.0,
-                "Hasta": 420.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136613,
-                "Desde": 420.0,
-                "Hasta": 422.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136614,
-                "Desde": 422.0,
-                "Hasta": 424.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136615,
-                "Desde": 424.0,
-                "Hasta": 426.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136616,
-                "Desde": 426.0,
-                "Hasta": 428.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136617,
-                "Desde": 428.0,
-                "Hasta": 430.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136618,
-                "Desde": 430.0,
-                "Hasta": 432.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136619,
-                "Desde": 432.0,
-                "Hasta": 434.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136620,
-                "Desde": 432.0,
-                "Hasta": 434.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136621,
-                "Desde": 434.0,
-                "Hasta": 436.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136622,
-                "Desde": 436.0,
-                "Hasta": 438.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136623,
-                "Desde": 438.0,
-                "Hasta": 440.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136624,
-                "Desde": 440.0,
-                "Hasta": 442.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136625,
-                "Desde": 442.0,
-                "Hasta": 444.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136626,
-                "Desde": 444.0,
-                "Hasta": 446.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136627,
-                "Desde": 446.0,
-                "Hasta": 448.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136628,
-                "Desde": 448.0,
-                "Hasta": 450.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136629,
-                "Desde": 450.0,
-                "Hasta": 452.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136630,
-                "Desde": 452.0,
-                "Hasta": 454.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136631,
-                "Desde": 452.0,
-                "Hasta": 454.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136632,
-                "Desde": 454.0,
-                "Hasta": 456.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136633,
-                "Desde": 456.0,
-                "Hasta": 458.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136634,
-                "Desde": 458.0,
-                "Hasta": 460.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136635,
-                "Desde": 460.0,
-                "Hasta": 462.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136636,
-                "Desde": 462.0,
-                "Hasta": 464.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136637,
-                "Desde": 464.0,
-                "Hasta": 466.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136638,
-                "Desde": 464.0,
-                "Hasta": 466.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 136639,
-                "Desde": 466.0,
-                "Hasta": 468.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136640,
-                "Desde": 468.0,
-                "Hasta": 470.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136641,
-                "Desde": 470.0,
-                "Hasta": 472.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 136642,
-                "Desde": 470.0,
-                "Hasta": 472.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 136643,
-                "Desde": 472.0,
-                "Hasta": 474.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136644,
-                "Desde": 474.0,
-                "Hasta": 476.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136645,
-                "Desde": 476.0,
-                "Hasta": 478.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136646,
-                "Desde": 478.0,
-                "Hasta": 480.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136647,
-                "Desde": 480.0,
-                "Hasta": 482.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136648,
-                "Desde": 482.0,
-                "Hasta": 484.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136649,
-                "Desde": 484.0,
-                "Hasta": 486.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136650,
-                "Desde": 486.0,
-                "Hasta": 488.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136651,
-                "Desde": 488.0,
-                "Hasta": 490.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136652,
-                "Desde": 490.0,
-                "Hasta": 492.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136653,
-                "Desde": 490.0,
-                "Hasta": 492.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 136654,
-                "Desde": 492.0,
-                "Hasta": 494.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136655,
-                "Desde": 494.0,
-                "Hasta": 496.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136656,
-                "Desde": 496.0,
-                "Hasta": 498.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 136657,
-                "Desde": 498.0,
-                "Hasta": 500.0,
-                "QAQC": ""
-            }
-        ],
-        "ENR-025": [
-            {
-                "Muestra": 137411,
+                "Muestra": 138453,
                 "Desde": 0.0,
                 "Hasta": 2.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137412,
+                "Muestra": 138454,
                 "Desde": 2.0,
                 "Hasta": 4.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137413,
+                "Muestra": 138455,
                 "Desde": 4.0,
                 "Hasta": 6.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137414,
+                "Muestra": 138456,
                 "Desde": 6.0,
                 "Hasta": 8.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137415,
+                "Muestra": 138457,
                 "Desde": 8.0,
                 "Hasta": 10.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137416,
+                "Muestra": 138458,
                 "Desde": 10.0,
                 "Hasta": 12.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137417,
+                "Muestra": 138459,
                 "Desde": 12.0,
                 "Hasta": 14.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137418,
+                "Muestra": 138460,
                 "Desde": 14.0,
                 "Hasta": 16.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137419,
+                "Muestra": 138461,
+                "Desde": 14.0,
+                "Hasta": 16.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138462,
                 "Desde": 16.0,
                 "Hasta": 18.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137420,
-                "Desde": 16.0,
-                "Hasta": 18.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137421,
+                "Muestra": 138463,
                 "Desde": 18.0,
                 "Hasta": 20.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137422,
+                "Muestra": 138464,
                 "Desde": 20.0,
                 "Hasta": 22.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137423,
+                "Muestra": 138465,
                 "Desde": 22.0,
                 "Hasta": 24.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137424,
+                "Muestra": 138466,
                 "Desde": 24.0,
                 "Hasta": 26.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137425,
+                "Muestra": 138467,
                 "Desde": 26.0,
                 "Hasta": 28.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137426,
+                "Muestra": 138468,
                 "Desde": 28.0,
                 "Hasta": 30.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137427,
+                "Muestra": 138469,
+                "Desde": 28.0,
+                "Hasta": 30.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138470,
                 "Desde": 30.0,
                 "Hasta": 32.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137428,
+                "Muestra": 138471,
                 "Desde": 32.0,
                 "Hasta": 34.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137429,
+                "Muestra": 138472,
                 "Desde": 34.0,
                 "Hasta": 36.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137430,
-                "Desde": 36.0,
-                "Hasta": 38.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137431,
-                "Desde": 36.0,
-                "Hasta": 38.0,
+                "Muestra": 138473,
+                "Desde": 34.0,
+                "Hasta": 36.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137432,
+                "Muestra": 138474,
+                "Desde": 36.0,
+                "Hasta": 38.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138475,
                 "Desde": 38.0,
                 "Hasta": 40.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137433,
-                "Desde": 38.0,
-                "Hasta": 40.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137434,
+                "Muestra": 138476,
                 "Desde": 40.0,
                 "Hasta": 42.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137435,
+                "Muestra": 138477,
                 "Desde": 42.0,
                 "Hasta": 44.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137436,
+                "Muestra": 138478,
                 "Desde": 44.0,
                 "Hasta": 46.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137437,
+                "Muestra": 138479,
                 "Desde": 46.0,
                 "Hasta": 48.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137438,
+                "Muestra": 138480,
                 "Desde": 48.0,
                 "Hasta": 50.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137439,
+                "Muestra": 138481,
                 "Desde": 50.0,
                 "Hasta": 52.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137440,
+                "Muestra": 138482,
                 "Desde": 52.0,
                 "Hasta": 54.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137441,
+                "Muestra": 138483,
+                "Desde": 52.0,
+                "Hasta": 54.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138484,
                 "Desde": 54.0,
                 "Hasta": 56.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137442,
-                "Desde": 54.0,
-                "Hasta": 56.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137443,
+                "Muestra": 138485,
                 "Desde": 56.0,
                 "Hasta": 58.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137444,
+                "Muestra": 138486,
                 "Desde": 58.0,
                 "Hasta": 60.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137445,
+                "Muestra": 138487,
                 "Desde": 60.0,
                 "Hasta": 62.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137446,
+                "Muestra": 138488,
                 "Desde": 62.0,
                 "Hasta": 64.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137447,
+                "Muestra": 138489,
                 "Desde": 64.0,
                 "Hasta": 66.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137448,
+                "Muestra": 138490,
                 "Desde": 66.0,
                 "Hasta": 68.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137449,
+                "Muestra": 138491,
                 "Desde": 68.0,
                 "Hasta": 70.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137450,
+                "Muestra": 138492,
                 "Desde": 70.0,
                 "Hasta": 72.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137451,
+                "Muestra": 138493,
                 "Desde": 72.0,
                 "Hasta": 74.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137452,
-                "Desde": 74.0,
-                "Hasta": 76.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137453,
-                "Desde": 74.0,
-                "Hasta": 76.0,
+                "Muestra": 138494,
+                "Desde": 72.0,
+                "Hasta": 74.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137454,
+                "Muestra": 138495,
+                "Desde": 74.0,
+                "Hasta": 76.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138496,
                 "Desde": 76.0,
                 "Hasta": 78.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137455,
+                "Muestra": 138497,
                 "Desde": 78.0,
                 "Hasta": 80.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137456,
+                "Muestra": 138498,
                 "Desde": 80.0,
                 "Hasta": 82.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137457,
+                "Muestra": 138499,
+                "Desde": 80.0,
+                "Hasta": 82.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138500,
                 "Desde": 82.0,
                 "Hasta": 84.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137458,
+                "Muestra": 138501,
                 "Desde": 84.0,
                 "Hasta": 86.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137459,
+                "Muestra": 138502,
                 "Desde": 86.0,
                 "Hasta": 88.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137460,
+                "Muestra": 138503,
                 "Desde": 88.0,
                 "Hasta": 90.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137461,
-                "Desde": 88.0,
-                "Hasta": 90.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137462,
+                "Muestra": 138504,
                 "Desde": 90.0,
                 "Hasta": 92.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137463,
+                "Muestra": 138505,
+                "Desde": 90.0,
+                "Hasta": 92.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138506,
                 "Desde": 92.0,
                 "Hasta": 94.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137464,
-                "Desde": 92.0,
-                "Hasta": 94.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137465,
+                "Muestra": 138507,
                 "Desde": 94.0,
                 "Hasta": 96.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137466,
+                "Muestra": 138508,
                 "Desde": 96.0,
                 "Hasta": 98.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137467,
+                "Muestra": 138509,
                 "Desde": 98.0,
                 "Hasta": 100.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137468,
+                "Muestra": 138510,
                 "Desde": 100.0,
                 "Hasta": 102.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137469,
+                "Muestra": 138511,
                 "Desde": 102.0,
                 "Hasta": 104.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137470,
+                "Muestra": 138512,
                 "Desde": 104.0,
                 "Hasta": 106.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137471,
+                "Muestra": 138513,
                 "Desde": 106.0,
                 "Hasta": 108.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137472,
+                "Muestra": 138514,
                 "Desde": 108.0,
                 "Hasta": 110.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137473,
+                "Muestra": 138515,
                 "Desde": 110.0,
                 "Hasta": 112.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137474,
-                "Desde": 112.0,
-                "Hasta": 114.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137475,
-                "Desde": 112.0,
-                "Hasta": 114.0,
+                "Muestra": 138516,
+                "Desde": 110.0,
+                "Hasta": 112.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137476,
+                "Muestra": 138517,
+                "Desde": 112.0,
+                "Hasta": 114.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138518,
                 "Desde": 114.0,
                 "Hasta": 116.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137477,
+                "Muestra": 138519,
                 "Desde": 116.0,
                 "Hasta": 118.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137478,
+                "Muestra": 138520,
                 "Desde": 118.0,
                 "Hasta": 120.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137479,
+                "Muestra": 138521,
                 "Desde": 120.0,
                 "Hasta": 122.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137480,
+                "Muestra": 138522,
                 "Desde": 122.0,
                 "Hasta": 124.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137481,
+                "Muestra": 138523,
                 "Desde": 124.0,
                 "Hasta": 126.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137482,
+                "Muestra": 138524,
                 "Desde": 126.0,
                 "Hasta": 128.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137483,
+                "Muestra": 138525,
                 "Desde": 128.0,
                 "Hasta": 130.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137484,
+                "Muestra": 138526,
+                "Desde": 128.0,
+                "Hasta": 130.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138527,
                 "Desde": 130.0,
                 "Hasta": 132.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137485,
-                "Desde": 130.0,
-                "Hasta": 132.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137486,
+                "Muestra": 138528,
                 "Desde": 132.0,
                 "Hasta": 134.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137487,
+                "Muestra": 138529,
+                "Desde": 132.0,
+                "Hasta": 134.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138530,
                 "Desde": 134.0,
                 "Hasta": 136.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137488,
+                "Muestra": 138531,
                 "Desde": 136.0,
                 "Hasta": 138.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137489,
+                "Muestra": 138532,
                 "Desde": 138.0,
                 "Hasta": 140.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137490,
-                "Desde": 138.0,
-                "Hasta": 140.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137491,
+                "Muestra": 138533,
                 "Desde": 140.0,
                 "Hasta": 142.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137492,
+                "Muestra": 138534,
                 "Desde": 142.0,
                 "Hasta": 144.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137493,
+                "Muestra": 138535,
                 "Desde": 144.0,
                 "Hasta": 146.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137494,
+                "Muestra": 138536,
                 "Desde": 146.0,
                 "Hasta": 148.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137495,
+                "Muestra": 138537,
                 "Desde": 148.0,
                 "Hasta": 150.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137496,
-                "Desde": 150.0,
-                "Hasta": 152.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137497,
-                "Desde": 150.0,
-                "Hasta": 152.0,
+                "Muestra": 138538,
+                "Desde": 148.0,
+                "Hasta": 150.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137498,
+                "Muestra": 138539,
+                "Desde": 150.0,
+                "Hasta": 152.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138540,
                 "Desde": 152.0,
                 "Hasta": 154.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137499,
+                "Muestra": 138541,
                 "Desde": 154.0,
                 "Hasta": 156.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137500,
+                "Muestra": 138542,
                 "Desde": 156.0,
                 "Hasta": 158.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137501,
+                "Muestra": 138543,
                 "Desde": 158.0,
                 "Hasta": 160.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137502,
+                "Muestra": 138544,
                 "Desde": 160.0,
                 "Hasta": 162.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137503,
+                "Muestra": 138545,
                 "Desde": 162.0,
                 "Hasta": 164.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137504,
+                "Muestra": 138546,
                 "Desde": 164.0,
                 "Hasta": 166.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137505,
+                "Muestra": 138547,
                 "Desde": 166.0,
                 "Hasta": 168.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137506,
+                "Muestra": 138548,
+                "Desde": 166.0,
+                "Hasta": 168.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138549,
                 "Desde": 168.0,
                 "Hasta": 170.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137507,
-                "Desde": 168.0,
-                "Hasta": 170.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137508,
+                "Muestra": 138550,
                 "Desde": 170.0,
                 "Hasta": 172.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137509,
+                "Muestra": 138551,
                 "Desde": 172.0,
                 "Hasta": 174.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137510,
+                "Muestra": 138552,
                 "Desde": 174.0,
                 "Hasta": 176.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137511,
+                "Muestra": 138553,
                 "Desde": 176.0,
                 "Hasta": 178.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137512,
+                "Muestra": 138554,
                 "Desde": 178.0,
                 "Hasta": 180.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137513,
+                "Muestra": 138555,
                 "Desde": 180.0,
                 "Hasta": 182.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137514,
+                "Muestra": 138556,
                 "Desde": 182.0,
                 "Hasta": 184.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137515,
+                "Muestra": 138557,
                 "Desde": 184.0,
                 "Hasta": 186.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137516,
-                "Desde": 186.0,
-                "Hasta": 188.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137517,
-                "Desde": 188.0,
-                "Hasta": 190.0,
-                "QAQC": "LLEVA DUP"
-            },
-            {
-                "Muestra": 137518,
-                "Desde": 188.0,
-                "Hasta": 190.0,
-                "QAQC": "Duplicado"
-            },
-            {
-                "Muestra": 137519,
-                "Desde": 190.0,
-                "Hasta": 192.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137520,
-                "Desde": 190.0,
-                "Hasta": 192.0,
+                "Muestra": 138558,
+                "Desde": 184.0,
+                "Hasta": 186.0,
                 "QAQC": "BLK Grueso"
             },
             {
-                "Muestra": 137521,
+                "Muestra": 138559,
+                "Desde": 186.0,
+                "Hasta": 188.0,
+                "QAQC": "LLEVA DUP"
+            },
+            {
+                "Muestra": 138560,
+                "Desde": 186.0,
+                "Hasta": 188.0,
+                "QAQC": "Duplicado"
+            },
+            {
+                "Muestra": 138561,
+                "Desde": 188.0,
+                "Hasta": 190.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138562,
+                "Desde": 190.0,
+                "Hasta": 192.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138563,
                 "Desde": 192.0,
                 "Hasta": 194.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137522,
+                "Muestra": 138564,
                 "Desde": 194.0,
                 "Hasta": 196.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137523,
+                "Muestra": 138565,
                 "Desde": 196.0,
                 "Hasta": 198.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137524,
+                "Muestra": 138566,
                 "Desde": 198.0,
                 "Hasta": 200.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137525,
+                "Muestra": 138567,
                 "Desde": 200.0,
                 "Hasta": 202.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137526,
+                "Muestra": 138568,
                 "Desde": 202.0,
                 "Hasta": 204.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137527,
+                "Muestra": 138569,
                 "Desde": 204.0,
                 "Hasta": 206.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137528,
+                "Muestra": 138570,
+                "Desde": 204.0,
+                "Hasta": 206.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138571,
                 "Desde": 206.0,
                 "Hasta": 208.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137529,
-                "Desde": 206.0,
-                "Hasta": 208.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137530,
+                "Muestra": 138572,
                 "Desde": 208.0,
                 "Hasta": 210.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137531,
+                "Muestra": 138573,
                 "Desde": 210.0,
                 "Hasta": 212.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137532,
+                "Muestra": 138574,
                 "Desde": 212.0,
                 "Hasta": 214.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137533,
+                "Muestra": 138575,
                 "Desde": 214.0,
                 "Hasta": 216.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137534,
+                "Muestra": 138576,
                 "Desde": 216.0,
                 "Hasta": 218.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137535,
+                "Muestra": 138577,
                 "Desde": 218.0,
                 "Hasta": 220.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137536,
+                "Muestra": 138578,
                 "Desde": 220.0,
                 "Hasta": 222.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137537,
+                "Muestra": 138579,
                 "Desde": 222.0,
                 "Hasta": 224.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137538,
+                "Muestra": 138580,
                 "Desde": 224.0,
                 "Hasta": 226.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137539,
-                "Desde": 226.0,
-                "Hasta": 228.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137540,
-                "Desde": 226.0,
-                "Hasta": 228.0,
+                "Muestra": 138581,
+                "Desde": 224.0,
+                "Hasta": 226.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137541,
+                "Muestra": 138582,
+                "Desde": 226.0,
+                "Hasta": 228.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138583,
                 "Desde": 228.0,
                 "Hasta": 230.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137542,
+                "Muestra": 138584,
                 "Desde": 230.0,
                 "Hasta": 232.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137543,
+                "Muestra": 138585,
                 "Desde": 232.0,
                 "Hasta": 234.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137544,
+                "Muestra": 138586,
                 "Desde": 234.0,
                 "Hasta": 236.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137545,
+                "Muestra": 138587,
                 "Desde": 236.0,
                 "Hasta": 238.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137546,
+                "Muestra": 138588,
+                "Desde": 236.0,
+                "Hasta": 238.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138589,
                 "Desde": 238.0,
                 "Hasta": 240.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137547,
-                "Desde": 238.0,
-                "Hasta": 240.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137548,
+                "Muestra": 138590,
                 "Desde": 240.0,
                 "Hasta": 242.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137549,
+                "Muestra": 138591,
                 "Desde": 242.0,
                 "Hasta": 244.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137550,
+                "Muestra": 138592,
+                "Desde": 242.0,
+                "Hasta": 244.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138593,
                 "Desde": 244.0,
                 "Hasta": 246.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137551,
-                "Desde": 244.0,
-                "Hasta": 246.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137552,
+                "Muestra": 138594,
                 "Desde": 246.0,
                 "Hasta": 248.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137553,
+                "Muestra": 138595,
                 "Desde": 248.0,
                 "Hasta": 250.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137554,
+                "Muestra": 138596,
                 "Desde": 250.0,
                 "Hasta": 252.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137555,
+                "Muestra": 138597,
                 "Desde": 252.0,
                 "Hasta": 254.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137556,
+                "Muestra": 138598,
                 "Desde": 254.0,
                 "Hasta": 256.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137557,
+                "Muestra": 138599,
                 "Desde": 256.0,
                 "Hasta": 258.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137558,
+                "Muestra": 138600,
                 "Desde": 258.0,
                 "Hasta": 260.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137559,
+                "Muestra": 138601,
                 "Desde": 260.0,
                 "Hasta": 262.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137560,
+                "Muestra": 138602,
                 "Desde": 262.0,
                 "Hasta": 264.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137561,
-                "Desde": 264.0,
-                "Hasta": 266.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137562,
-                "Desde": 264.0,
-                "Hasta": 266.0,
+                "Muestra": 138603,
+                "Desde": 262.0,
+                "Hasta": 264.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137563,
+                "Muestra": 138604,
+                "Desde": 264.0,
+                "Hasta": 266.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138605,
                 "Desde": 266.0,
                 "Hasta": 268.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137564,
+                "Muestra": 138606,
                 "Desde": 268.0,
                 "Hasta": 270.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137565,
+                "Muestra": 138607,
                 "Desde": 270.0,
                 "Hasta": 272.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137566,
+                "Muestra": 138608,
                 "Desde": 272.0,
                 "Hasta": 274.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137567,
+                "Muestra": 138609,
                 "Desde": 274.0,
                 "Hasta": 276.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137568,
+                "Muestra": 138610,
                 "Desde": 276.0,
                 "Hasta": 278.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137569,
+                "Muestra": 138611,
                 "Desde": 278.0,
                 "Hasta": 280.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137570,
+                "Muestra": 138612,
                 "Desde": 280.0,
                 "Hasta": 282.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137571,
+                "Muestra": 138613,
+                "Desde": 280.0,
+                "Hasta": 282.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138614,
                 "Desde": 282.0,
                 "Hasta": 284.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137572,
-                "Desde": 282.0,
-                "Hasta": 284.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137573,
+                "Muestra": 138615,
                 "Desde": 284.0,
                 "Hasta": 286.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137574,
+                "Muestra": 138616,
                 "Desde": 286.0,
                 "Hasta": 288.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137575,
+                "Muestra": 138617,
                 "Desde": 288.0,
                 "Hasta": 290.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137576,
+                "Muestra": 138618,
                 "Desde": 288.0,
                 "Hasta": 290.0,
                 "QAQC": "BLK Grueso"
             },
             {
-                "Muestra": 137577,
+                "Muestra": 138619,
                 "Desde": 290.0,
                 "Hasta": 292.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137578,
+                "Muestra": 138620,
                 "Desde": 292.0,
                 "Hasta": 294.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137579,
+                "Muestra": 138621,
                 "Desde": 294.0,
                 "Hasta": 296.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137580,
+                "Muestra": 138622,
                 "Desde": 296.0,
                 "Hasta": 298.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137581,
+                "Muestra": 138623,
                 "Desde": 298.0,
                 "Hasta": 300.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137582,
+                "Muestra": 138624,
                 "Desde": 300.0,
                 "Hasta": 302.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137583,
-                "Desde": 302.0,
-                "Hasta": 304.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137584,
-                "Desde": 302.0,
-                "Hasta": 304.0,
+                "Muestra": 138625,
+                "Desde": 300.0,
+                "Hasta": 302.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137585,
+                "Muestra": 138626,
+                "Desde": 302.0,
+                "Hasta": 304.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138627,
                 "Desde": 304.0,
                 "Hasta": 306.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137586,
+                "Muestra": 138628,
                 "Desde": 306.0,
                 "Hasta": 308.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137587,
+                "Muestra": 138629,
                 "Desde": 308.0,
                 "Hasta": 310.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137588,
+                "Muestra": 138630,
                 "Desde": 310.0,
                 "Hasta": 312.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137589,
+                "Muestra": 138631,
                 "Desde": 312.0,
                 "Hasta": 314.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137590,
+                "Muestra": 138632,
                 "Desde": 314.0,
                 "Hasta": 316.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137591,
+                "Muestra": 138633,
                 "Desde": 316.0,
                 "Hasta": 318.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137592,
+                "Muestra": 138634,
                 "Desde": 318.0,
                 "Hasta": 320.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137593,
+                "Muestra": 138635,
+                "Desde": 318.0,
+                "Hasta": 320.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138636,
                 "Desde": 320.0,
                 "Hasta": 322.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137594,
-                "Desde": 320.0,
-                "Hasta": 322.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137595,
+                "Muestra": 138637,
                 "Desde": 322.0,
                 "Hasta": 324.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137596,
+                "Muestra": 138638,
                 "Desde": 324.0,
                 "Hasta": 326.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137597,
+                "Muestra": 138639,
                 "Desde": 326.0,
                 "Hasta": 328.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137598,
+                "Muestra": 138640,
                 "Desde": 328.0,
                 "Hasta": 330.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137599,
+                "Muestra": 138641,
                 "Desde": 330.0,
                 "Hasta": 332.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137600,
+                "Muestra": 138642,
                 "Desde": 332.0,
                 "Hasta": 334.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137601,
+                "Muestra": 138643,
                 "Desde": 334.0,
                 "Hasta": 336.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137602,
+                "Muestra": 138644,
                 "Desde": 336.0,
                 "Hasta": 338.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137603,
+                "Muestra": 138645,
                 "Desde": 338.0,
                 "Hasta": 340.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137604,
-                "Desde": 338.0,
-                "Hasta": 340.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137605,
-                "Desde": 340.0,
-                "Hasta": 342.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137606,
-                "Desde": 340.0,
-                "Hasta": 342.0,
+                "Muestra": 138646,
+                "Desde": 338.0,
+                "Hasta": 340.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137607,
+                "Muestra": 138647,
+                "Desde": 340.0,
+                "Hasta": 342.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138648,
+                "Desde": 340.0,
+                "Hasta": 342.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138649,
                 "Desde": 342.0,
                 "Hasta": 344.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137608,
+                "Muestra": 138650,
                 "Desde": 344.0,
                 "Hasta": 346.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137609,
+                "Muestra": 138651,
                 "Desde": 346.0,
                 "Hasta": 348.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137610,
+                "Muestra": 138652,
                 "Desde": 348.0,
                 "Hasta": 350.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137611,
+                "Muestra": 138653,
                 "Desde": 350.0,
                 "Hasta": 352.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137612,
+                "Muestra": 138654,
                 "Desde": 352.0,
                 "Hasta": 354.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137613,
+                "Muestra": 138655,
                 "Desde": 354.0,
                 "Hasta": 356.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137614,
+                "Muestra": 138656,
                 "Desde": 356.0,
                 "Hasta": 358.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137615,
+                "Muestra": 138657,
+                "Desde": 356.0,
+                "Hasta": 358.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138658,
                 "Desde": 358.0,
                 "Hasta": 360.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137616,
-                "Desde": 358.0,
-                "Hasta": 360.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137617,
+                "Muestra": 138659,
                 "Desde": 360.0,
                 "Hasta": 362.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137618,
+                "Muestra": 138660,
                 "Desde": 362.0,
                 "Hasta": 364.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137619,
+                "Muestra": 138661,
                 "Desde": 364.0,
                 "Hasta": 366.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137620,
+                "Muestra": 138662,
                 "Desde": 366.0,
                 "Hasta": 368.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137621,
+                "Muestra": 138663,
                 "Desde": 368.0,
                 "Hasta": 370.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137622,
+                "Muestra": 138664,
                 "Desde": 370.0,
                 "Hasta": 372.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137623,
+                "Muestra": 138665,
                 "Desde": 372.0,
                 "Hasta": 374.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137624,
+                "Muestra": 138666,
                 "Desde": 374.0,
                 "Hasta": 376.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137625,
+                "Muestra": 138667,
                 "Desde": 376.0,
                 "Hasta": 378.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137626,
-                "Desde": 378.0,
-                "Hasta": 380.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137627,
-                "Desde": 378.0,
-                "Hasta": 380.0,
+                "Muestra": 138668,
+                "Desde": 376.0,
+                "Hasta": 378.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137628,
+                "Muestra": 138669,
+                "Desde": 378.0,
+                "Hasta": 380.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138670,
                 "Desde": 380.0,
                 "Hasta": 382.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137629,
+                "Muestra": 138671,
                 "Desde": 382.0,
                 "Hasta": 384.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137630,
+                "Muestra": 138672,
                 "Desde": 384.0,
                 "Hasta": 386.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137631,
+                "Muestra": 138673,
                 "Desde": 386.0,
                 "Hasta": 388.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137632,
+                "Muestra": 138674,
                 "Desde": 388.0,
                 "Hasta": 390.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137633,
-                "Desde": 388.0,
-                "Hasta": 390.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137634,
+                "Muestra": 138675,
                 "Desde": 390.0,
                 "Hasta": 392.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137635,
+                "Muestra": 138676,
                 "Desde": 392.0,
                 "Hasta": 394.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137636,
+                "Muestra": 138677,
+                "Desde": 392.0,
+                "Hasta": 394.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138678,
                 "Desde": 394.0,
                 "Hasta": 396.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137637,
+                "Muestra": 138679,
+                "Desde": 394.0,
+                "Hasta": 396.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138680,
                 "Desde": 396.0,
                 "Hasta": 398.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137638,
-                "Desde": 396.0,
-                "Hasta": 398.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137639,
+                "Muestra": 138681,
                 "Desde": 398.0,
                 "Hasta": 400.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137640,
+                "Muestra": 138682,
                 "Desde": 400.0,
                 "Hasta": 402.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137641,
+                "Muestra": 138683,
                 "Desde": 402.0,
                 "Hasta": 404.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137642,
+                "Muestra": 138684,
                 "Desde": 404.0,
                 "Hasta": 406.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137643,
+                "Muestra": 138685,
                 "Desde": 406.0,
                 "Hasta": 408.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137644,
+                "Muestra": 138686,
                 "Desde": 408.0,
                 "Hasta": 410.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137645,
+                "Muestra": 138687,
                 "Desde": 410.0,
                 "Hasta": 412.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137646,
+                "Muestra": 138688,
                 "Desde": 412.0,
                 "Hasta": 414.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137647,
+                "Muestra": 138689,
                 "Desde": 414.0,
                 "Hasta": 416.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137648,
-                "Desde": 416.0,
-                "Hasta": 418.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137649,
-                "Desde": 416.0,
-                "Hasta": 418.0,
+                "Muestra": 138690,
+                "Desde": 414.0,
+                "Hasta": 416.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137650,
+                "Muestra": 138691,
+                "Desde": 416.0,
+                "Hasta": 418.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138692,
                 "Desde": 418.0,
                 "Hasta": 420.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137651,
+                "Muestra": 138693,
                 "Desde": 420.0,
                 "Hasta": 422.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137652,
+                "Muestra": 138694,
                 "Desde": 422.0,
                 "Hasta": 424.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137653,
+                "Muestra": 138695,
                 "Desde": 424.0,
                 "Hasta": 426.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137654,
+                "Muestra": 138696,
                 "Desde": 426.0,
                 "Hasta": 428.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137655,
+                "Muestra": 138697,
                 "Desde": 428.0,
                 "Hasta": 430.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137656,
+                "Muestra": 138698,
                 "Desde": 430.0,
                 "Hasta": 432.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137657,
+                "Muestra": 138699,
                 "Desde": 432.0,
                 "Hasta": 434.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137658,
+                "Muestra": 138700,
+                "Desde": 432.0,
+                "Hasta": 434.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138701,
                 "Desde": 434.0,
                 "Hasta": 436.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137659,
-                "Desde": 434.0,
-                "Hasta": 436.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137660,
+                "Muestra": 138702,
                 "Desde": 436.0,
                 "Hasta": 438.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137661,
+                "Muestra": 138703,
                 "Desde": 438.0,
                 "Hasta": 440.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137662,
-                "Desde": 438.0,
-                "Hasta": 440.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137663,
+                "Muestra": 138704,
                 "Desde": 440.0,
                 "Hasta": 442.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137664,
+                "Muestra": 138705,
                 "Desde": 442.0,
                 "Hasta": 444.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137665,
+                "Muestra": 138706,
                 "Desde": 444.0,
                 "Hasta": 446.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137666,
+                "Muestra": 138707,
+                "Desde": 444.0,
+                "Hasta": 446.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138708,
                 "Desde": 446.0,
                 "Hasta": 448.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137667,
+                "Muestra": 138709,
                 "Desde": 448.0,
                 "Hasta": 450.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137668,
+                "Muestra": 138710,
                 "Desde": 450.0,
                 "Hasta": 452.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137669,
+                "Muestra": 138711,
                 "Desde": 452.0,
                 "Hasta": 454.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137670,
-                "Desde": 454.0,
-                "Hasta": 456.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137671,
-                "Desde": 454.0,
-                "Hasta": 456.0,
+                "Muestra": 138712,
+                "Desde": 452.0,
+                "Hasta": 454.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137672,
+                "Muestra": 138713,
+                "Desde": 454.0,
+                "Hasta": 456.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138714,
                 "Desde": 456.0,
                 "Hasta": 458.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137673,
+                "Muestra": 138715,
                 "Desde": 458.0,
                 "Hasta": 460.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137674,
+                "Muestra": 138716,
                 "Desde": 460.0,
                 "Hasta": 462.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137675,
+                "Muestra": 138717,
                 "Desde": 462.0,
                 "Hasta": 464.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137676,
+                "Muestra": 138718,
                 "Desde": 464.0,
                 "Hasta": 466.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137677,
+                "Muestra": 138719,
                 "Desde": 466.0,
                 "Hasta": 468.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137678,
+                "Muestra": 138720,
                 "Desde": 468.0,
                 "Hasta": 470.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137679,
+                "Muestra": 138721,
                 "Desde": 470.0,
                 "Hasta": 472.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137680,
+                "Muestra": 138722,
+                "Desde": 470.0,
+                "Hasta": 472.0,
+                "QAQC": "Duplicado#10"
+            },
+            {
+                "Muestra": 138723,
                 "Desde": 472.0,
                 "Hasta": 474.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137681,
-                "Desde": 472.0,
-                "Hasta": 474.0,
-                "QAQC": "Duplicado#10"
-            },
-            {
-                "Muestra": 137682,
+                "Muestra": 138724,
                 "Desde": 474.0,
                 "Hasta": 476.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137683,
+                "Muestra": 138725,
                 "Desde": 476.0,
                 "Hasta": 478.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137684,
+                "Muestra": 138726,
                 "Desde": 478.0,
                 "Hasta": 480.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137685,
+                "Muestra": 138727,
                 "Desde": 480.0,
                 "Hasta": 482.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137686,
+                "Muestra": 138728,
                 "Desde": 482.0,
                 "Hasta": 484.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137687,
+                "Muestra": 138729,
                 "Desde": 484.0,
                 "Hasta": 486.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137688,
+                "Muestra": 138730,
                 "Desde": 486.0,
                 "Hasta": 488.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137689,
+                "Muestra": 138731,
                 "Desde": 488.0,
                 "Hasta": 490.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137690,
-                "Desde": 488.0,
-                "Hasta": 490.0,
-                "QAQC": "BLK Grueso"
-            },
-            {
-                "Muestra": 137691,
+                "Muestra": 138732,
                 "Desde": 490.0,
                 "Hasta": 492.0,
-                "QAQC": ""
-            },
-            {
-                "Muestra": 137692,
-                "Desde": 492.0,
-                "Hasta": 494.0,
                 "QAQC": "LLEVA DUP"
             },
             {
-                "Muestra": 137693,
-                "Desde": 492.0,
-                "Hasta": 494.0,
+                "Muestra": 138733,
+                "Desde": 490.0,
+                "Hasta": 492.0,
                 "QAQC": "Duplicado"
             },
             {
-                "Muestra": 137694,
+                "Muestra": 138734,
+                "Desde": 492.0,
+                "Hasta": 494.0,
+                "QAQC": ""
+            },
+            {
+                "Muestra": 138735,
                 "Desde": 494.0,
                 "Hasta": 496.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137695,
+                "Muestra": 138736,
                 "Desde": 496.0,
                 "Hasta": 498.0,
                 "QAQC": ""
             },
             {
-                "Muestra": 137696,
+                "Muestra": 138737,
+                "Desde": 496.0,
+                "Hasta": 498.0,
+                "QAQC": "BLK Grueso"
+            },
+            {
+                "Muestra": 138738,
                 "Desde": 498.0,
                 "Hasta": 500.0,
                 "QAQC": ""
